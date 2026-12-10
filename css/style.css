@@ -465,12 +465,12 @@ h3 {
     font-size: 14px;
     text-align: left;
     border-collapse: collapse;
-    color:#fff;
 }
 
 .weekly-availability th,
 .weekly-availability td {
     padding: 3px 0;
+    color:#fff;
 }
 
 .footer-search-input {
